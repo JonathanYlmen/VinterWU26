@@ -23,8 +23,8 @@ body {
     width: 100%;
     background-color: white;
     display: grid;
-    grid-template-columns: 10vw 1fr;
-    grid-template-rows: 10% 1fr;
+    grid-template-columns: 10vw 90vw;
+    grid-template-rows: 10% 90vh;
     grid-template-areas:
     'he he'
     'na ma'
@@ -50,16 +50,15 @@ nav {
     margin: var(--wrapper-grid-margin);
 }
 
-main {
-    display: grid;
+main {    display: grid; 
     margin: 0;
     height: 100%;
     width: 100%;
     grid-area: ma;
     background-color: var(--main-color);
     margin: var(--wrapper-grid-margin);
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-columns: minmax(20px 50%) minmax(20px 50%);
+    grid-template-rows: minmax(20px 50%) minmax(20px 50%);
     grid-template-areas:
     'img1 img2'
     'img3 img4'
@@ -67,29 +66,32 @@ main {
 
 #i1 {
     grid-area: img1;
-    height: 100%;
     width: 100%;
+    height: 50%;
 }
 
 #i2 {
     grid-area: img2;
-    height: 100%;
     width: 100%;
-
+    height: 50%;
 }
 
 #i3 {
     grid-area: img3;
-    height: 100%;
     width: 100%;
+    height: 50%;
 
 }
 
 #i4 {
     grid-area: img4;
-    height: 100%;
     width: 100%;
+    height: 50%;
 
 }
 
+img {
+    height: 100%;
+    width: 100%;
+}
 
